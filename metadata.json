@@ -1,0 +1,6 @@
+{
+  "name": "Diamond Institute Management",
+  "description": "Mobile-first institute management PWA for students, attendance, fees, manual payment verification, course tracking, certificates, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
